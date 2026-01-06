@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:14
+    container_name: csueb_db
+    restart: always
+    environment:
+      POSTGRES_USER: csueb_dev
+      POSTGRES_PASSWORD: dev_password_change_me
+      POSTGRES_DB: csueb_advisor
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

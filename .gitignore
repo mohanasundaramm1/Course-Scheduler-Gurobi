@@ -8,3 +8,8 @@ dist/
 build/
 .pytest_cache/
 postgres_data/
+*.db
+*.log
+.gemini/
+.idea/
+.vscode/

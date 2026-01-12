@@ -1,0 +1,246 @@
+Student ID:__________________________
+Student Name:_______________________
+Advisor Name:_______________________
+Catalog: 2025-2026 Cal State East Bay Catalog
+Program: Business Analytics, M.S.
+Business Analytics, M.S.
+Delivery Formats Available: Face to Face
+Business Analytics, M.S. Program
+Program Description
+The Master of Science in Business Analytics (M.S.B.A.) provides students with a balanced and broad set of knowledge and skills in data
+analytics. This degree offers an in-depth study of advanced technologies and methods used in business analytics and develops students’
+knowledge and skills in applying analytics to solve business problems. 
+Career Opportunities
+The M.S.B.A. program prepares students for exciting career opportunities in business and data analytics, business intelligence, data
+science, and data engineering.
+Admission Requirements
+The M.S. Business Analytics minimum admission requirements include:
+Baccalaureate degree from an accredited college or university and strong quantitative and computer programming background.
+Demonstrated mastery of college algebra, statistics and object-oriented programming with a grade of “C” or better in relevant
+coursework.
+Undergraduate degree with at least 2.5 Grade Point Average (or equivalent).
+Acceptable percentile rankings in verbal and quantitative section of GRE or GMAT. No preference for one test over the other. GRE
+or GMAT may be waived for applicants with (1) three or more years of full-time work experience in IT, quantitative analysis, or a
+related ﬁeld OR (2) A degree from a regionally accredited University in the US with a GPA of 3.0 or higher.
+For International students: demonstrated proof of English proﬁciency, e.g., TOEFL score of 80 (internet based), or IELTS of 6.5 or
+above.
+Note: Admission to the program is selective. Meeting the minimum requirement does not guarantee the admission.
+Student Standing and Progress Toward the Degree
+There are three categories of student status which reﬂect student progress toward the degree: “Conditionally Classiﬁed Graduate,”
+“Classiﬁed Graduate,” and “Advancement to Candidacy.
+Students achieve “Conditionally Classiﬁed Graduate” status when they have been admitted to the MSBA degree program, but have
+not yet completed the prerequisites for “Classiﬁed Graduate” status in the M.S. in Business Analytics degree program.
+Students achieve “Classiﬁed Graduate” status when they have satisfactorily completed the prerequisites for “Classiﬁed Graduate”
+status in the M.S. in Business Analytics degree program. (See “Prerequisites for “Classiﬁed Graduate Status” below.) 
+Students are Advanced to Candidacy when they have completed the 30 semester units meeting the following criteria:
+All have a course grade of “C” or better.
+Have a combined 3.0 grade point average (minimum) in all units taken to satisfy the requirements of the student’s degree
+program.
+Have no more than 6 units for extension and/or transfer credit (any extension and/or transfer credit must be approved by the
+Program Director) and/or coursework taken in “Unclassiﬁed Post-baccalaureate” status.
+All units earned within the ﬁve years immediately preceding the completion of the requirements for the degree.
+To be eligible for the MSBA, a student must have been Advanced to Candidacy (see Graduate Studies  chapter of the catalog)
+Note: Students who fail to maintain progress by falling below a 3.0 GPA in their graduate courses for one or more consecutive semesters
+will be academically disqualiﬁed from the university.
+Prerequisites for “Classiﬁed Graduate” status
+Students must satisfactorily complete BAN 601 - Technology Fundamentals for Analytics with a grade of “B-” or better. 
+Students must satisfactorily complete BAN 602 - Quantitative Fundamentals for Analytics with a grade of “B-” or better. 
+Program Learning Outcomes
+Students who graduate with a Master of Science in Business Analytics will be able to:
+Demonstrate advanced knowledge and skills in using business analytics technology and applications.
+Build expertise in quantitative methods and tools for business analytics.
+Develop  skills in making effective business decisions through data analytics.
+Develop effective written communication skills in conveying project ideas, activities, and ﬁndings.
+Business Analytics Degree Requirements (30 units)
+Core Courses
+Complete the following six (6) courses for 18 units:
+1/5/26, 10:15 PM Business Analytics, M.S. - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18062&returnto=37316&print 1/4
+Course Name Units: Term Taken GradeGen Ed
+BAN 610 - Database Management and Applications
+Equivalent Quarter Course: ITM 6271.
+Units: 3
+BAN 612 - Data Analytics
+Equivalent Quarter Course: MGMT 6160.
+Units: 3
+BAN 622 - Data Engineering and Business Intelligence
+Equivalent Quarter Course: ITM 6280.
+Units: 3
+BAN 630 - Optimization Methods for Analytics
+Equivalent Quarter Course: MGMT 6165.
+Units: 3
+BAN 632 - Big Data Technology and Applications
+Equivalent Quarter Course: ITM 6273.
+Units: 3
+BAN 674 - Machine Learning for Business Analytics Units: 3
+Elective Courses
+Select three (3) courses from the following for 9 units:
+Course Name Units: Term Taken GradeGen Ed
+BAN 620 - Data Mining
+Equivalent Quarter Course: ITM 6285 or MGMT 6285.
+Units: 3
+BAN 660 - Advanced Topics in Big Data Units: 3
+BAN 670 - Advanced Topics in Analytics Units: 3
+BAN 671 - Generative AI for Business Applications Units: 3
+BAN 672 - Business Data Visualization Units: 3
+BAN 673 - Time Series Analytics Units: 3
+BAN 674 - Machine Learning for Business Analytics Units: 3
+BAN 675 - Text Analytics and Generative Artiﬁcial IntelligenceUnits: 3
+BAN 676 - Deep Learning for Business Applications Units: 3
+MGMT 616 - People Analytics
+Equivalent Quarter Course: MGMT 6622.
+Units: 3
+MGMT 654 - Enterprise Planning and Control
+Equivalent Quarter Course: MGMT 6130.
+Units: 3
+MGMT 658 - Project Management
+Equivalent Quarter Course: MGMT 6155.
+Units: 3
+MGMT 662 - Operations Analytics Units: 3
+MKTG 612 - Marketing Analytics
+Equivalent Quarter Course: MKTG 6402.
+Units: 3
+Capstone Requirement
+The Business Analytics Capstone Project for 3 units is required for all MSBA students:
+Course Name Units: Term Taken GradeGen Ed
+BAN 693 - Business Analytics Capstone Project Units: 3
+Other Graduate & Post-Baccalaureate Degree Requirements
+In addition to departmental requirements, every student must also satisfy the University requirements for graduation as described
+throughout this catalog. These include the 70% unit residence requirement; the ﬁve-year rule on currency of subject matter; the minimum
+number of units in 600-level courses; the “C” minimum grade for each graduate course; and the 3.00 grade point average in all units
+counted towards the degree.
+Department Courses Listed by Course Type
+Management Courses
+Department of Management
+Go to information for this department.
+Courses
+Business Analytics
+•  BAN 310 - Data Analysis with Python I Units: 3
+•  BAN 315 - Data Analysis with Python II Units: 3
+•  BAN 320 - Optimization and Simulation for Business Applications Units: 3 ; Breadth Area: GE-UD-5; Sustainability
+•  BAN 331 - Database Management and SQL Units: 3
+•  BAN 340 - Machine Learning for Business Applications Units: 3
+•  BAN 350 - Data Wrangling and Data Pipeline Units: 3
+•  BAN 441 - Business Data Visualization and Reporting Units: 3 ; Breadth Area: Social Justice
+•  BAN 449 - Big Data Technology and Business Applications Units: 3
+•  BAN 499 - Capstone Seminar Units: 3
+Entrepreneurship
+1/5/26, 10:15 PM Business Analytics, M.S. - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18062&returnto=37316&print 2/4
+•  MGMT 375 - Launching and Scaling New Ventures Units: 3
+•  MGMT 377 - Social and Environmental Entrepreneurship Units: 3
+•  MGMT 378 - Entrepreneurship Practicum Units: 3
+•  MGMT 485 - Launching and Scaling New Ventures Units: 3
+•  MGMT 487 - Entrepreneurship Practicum Units: 3
+Entrepreneurship: Graduate
+•  MGMT 673 - Entrepreneurship Strategy Units: 3
+•  MGMT 674 - Corporate Entrepreneurship Units: 3
+Information Technology Management
+•  ITM 110 - Fundamentals of Information Systems and Applications Units: 3
+•  ITM 300 - Information Technology Management Units: 3
+•  ITM 330 - Business Applications Programming Units: 3
+•  ITM 331 - Database Management and SQL Units: 3
+•  ITM 332 - Business Data Communications Units: 3
+•  ITM 336 - Information Systems Development and Management Units: 3
+•  ITM 338 - Cloud Computing and Ecommerce Units: 3
+•  ITM 398 - Internship Units: 1-3
+•  ITM 440 - Business Intelligence Systems Units: 3
+•  ITM 441 - Business Data Visualization and Reporting Units: 3 ; Breadth Area: Social Justice
+•  ITM 442 - Healthcare Information Systems Units: 3
+•  ITM 445 - Blockchain and Smart Contract Units: 3
+•  ITM 446 - Information Security Units: 3
+•  ITM 448 - Information Systems Analytics Units: 3
+•  ITM 449 - Advanced Topics in Information Technology Units: 3
+•  ITM 490 - Independent Study Units: 1-4
+•  ITM 497 - Issues in Information Technology Management Units: 3
+•  ITM 498 - Internship Units: 1-3
+Information Technology Management: Graduate
+•  ITM 690 - Independent Study Units: 1-4
+•  ITM 697 - Issues in Information Technology Management Units: 3
+•  ITM 698 - Internship Units: 1-3
+Management
+•  MGMT 300 - Business and Professional Ethics Units: 3 ; Breadth Area: Social Justice
+•  MGMT 310 - Organizational Behavior Units: 3
+•  MGMT 311 - Managing Diversity in the 21st Century Workplace Units: 3
+•  MGMT 312 - Human Resources Management Units: 3
+•  MGMT 314 - Leadership and Management Units: 3
+•  MGMT 316 - Training and Development Units: 3
+•  MGMT 318 - Employee Relations and Employment Law Units: 3
+•  MGMT 320 - Negotiation and Conﬂict Management Units: 3
+•  MGMT 350 - Decision Science Units: 3 ; Breadth Area: GE-UD-5
+•  MGMT 360 - Operations Management Units: 3
+•  MGMT 362 - AI-enhanced Service Management and Quality Improvement Units: 3
+•  MGMT 364 - Global Supply Chain Management Units: 3 ; Breadth Area: Diversity
+•  MGMT 365 - Enterprise Resource Planning and Control Units: 3
+•  MGMT 369 - Supply Management and E-Commerce Units: 3
+•  MGMT 370 - Business, Government and Society Units: 3 ; Breadth Area: Sustainability Overlay
+•  MGMT 385 - International Business Units: 3
+•  MGMT 398 - Internship Units: 1-3
+•  MGMT 400 - Seminar on Special Topics in Human Resource Management and Organizational Behavior Units: 3
+•  MGMT 402 - Managing the Global Workplace Units: 3
+•  MGMT 404 - Stafﬁng and Talent Management Units: 3
+•  MGMT 406 - Compensation and Reward Systems Units: 3
+•  MGMT 408 - HR Analytics Units: 3
+•  MGMT 450 - Project Management Units: 3
+•  MGMT 455 - AI Enabled Supply Chain and Logistics Analytics Units: 3
+•  MGMT 460 - Healthcare Analytics Units: 3
+•  MGMT 465 - Supply Chain Forecasting with Machine Learning Units: 3
+•  MGMT 490 - Independent Study Units: 1-4
+•  MGMT 497 - Issues in Management Units: 3
+•  MGMT 498 - Internship Units: 1-3
+•  MGMT 499 - Seminar in Strategic Business Management Units: 3
+Management: Graduate
+•  BAN 601 - Technology Fundamentals for Analytics Units: 3
+•  BAN 602 - Quantitative Fundamentals for Analytics Units: 3
+•  BAN 610 - Database Management and Applications Units: 3
+•  BAN 612 - Data Analytics Units: 3
+•  BAN 620 - Data Mining Units: 3
+•  BAN 622 - Data Engineering and Business Intelligence Units: 3
+•  BAN 630 - Optimization Methods for Analytics Units: 3
+•  BAN 632 - Big Data Technology and Applications Units: 3
+1/5/26, 10:15 PM Business Analytics, M.S. - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18062&returnto=37316&print 3/4
+•  BAN 660 - Advanced Topics in Big Data Units: 3
+•  BAN 670 - Advanced Topics in Analytics Units: 3
+•  BAN 671 - Generative AI for Business Applications Units: 3
+•  BAN 672 - Business Data Visualization Units: 3
+•  BAN 673 - Time Series Analytics Units: 3
+•  BAN 674 - Machine Learning for Business Analytics Units: 3
+•  BAN 675 - Text Analytics and Generative Artiﬁcial Intelligence Units: 3
+•  BAN 676 - Deep Learning for Business Applications Units: 3
+•  BAN 693 - Business Analytics Capstone Project Units: 3
+•  BAN 698 - Internship Units: 1-3
+•  MGMT 601 - Leading People and Organizations Units: 1.5
+•  MGMT 602 - Business Analytics for Managers Units: 3
+•  MGMT 603 - Managing Complex Issues in Global Context Units: 3
+•  MGMT 608 - Operations and Supply Chain Management Units: 3
+•  MGMT 609 - Negotiation and Conﬂict Resolution Units: 3
+•  MGMT 610 - Strategic Human Resources Management Units: 3
+•  MGMT 612 - Strategic Compensation and Reward Systems Units: 3
+•  MGMT 614 - Talent Management Units: 3
+•  MGMT 616 - People Analytics Units: 3
+•  MGMT 618 - Human Resources and the Law Units: 3
+•  MGMT 620 - Leading Teams and Managing Creativity Units: 3
+•  MGMT 622 - Managing the Global Workplace Units: 3
+•  MGMT 624 - Special Topics in Human Resource Management and Organizational Behavior Units: 3
+•  MGMT 650 - Global and Sustainable Supply Chains Units: 3
+•  MGMT 652 - Service Operations Management Units: 3
+•  MGMT 654 - Enterprise Planning and Control Units: 3
+•  MGMT 656 - Quality and Lean Management Units: 3
+•  MGMT 658 - Project Management Units: 3
+•  MGMT 660 - Healthcare Operations Management Units: 3
+•  MGMT 662 - Operations Analytics Units: 3
+•  MGMT 670 - Strategic Industry and Competitive Analysis Units: 3
+•  MGMT 672 - Lean Launchpad Seminar Units: 3
+•  MGMT 675 - Innovation Strategy Units: 3
+•  MGMT 676 - Global Strategy Units: 3
+•  MGMT 677 - International Field Immersion Units: 3
+•  MGMT 680 - Sustainability Strategy Units: 3
+•  MGMT 688 - Business Opportunity Consulting Project Units: 3
+•  MGMT 690 - Independent Study Units: 1-4
+•  MGMT 693 - Strategic Management Capstone (Project) Units: 3
+•  MGMT 697 - Issues in Management Units: 3
+•  MGMT 698 - Internship Units: 1-3
+Notes:
+1/5/26, 10:15 PM Business Analytics, M.S. - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18062&returnto=37316&print 4/4

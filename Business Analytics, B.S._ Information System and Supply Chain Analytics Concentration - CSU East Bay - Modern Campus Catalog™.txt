@@ -1,0 +1,302 @@
+Student ID:__________________________
+Student Name:_______________________
+Advisor Name:_______________________
+Catalog: 2025-2026 Cal State East Bay Catalog
+Program: Business Analytics, B.S.: Information System and
+Supply Chain Analytics Concentration
+Business Analytics, B.S.: Information System and Supply Chain Analytics
+Concentration
+Delivery Formats Available: Hybrid, Online Degree Completion.
+Business Analytics, B.S.
+Program Description
+To build computational skills with business insights, this designated STEM program explores emerging technologies and business
+practices in next-generation analytics, such as AI, ML, data pipeline, ITsystems, blockchain, business intelligence, and digital strategy.
+This program blends computer science skills with business applications to help students build core competencies and learn how to
+interpret analytical ﬁndings, uncover business-relevant insights, and advance their careers.
+The innovative curriculum consists of rigorous courses that will help build your capabilities in technical, analytical, and operational areas
+to prepare your career with computer analytics and management skills. The Business Analytics major requires four sets of courses: lower-
+division core courses (10-11 units), upper-division core courses (33 units), courses to fulﬁll concentration requirements (18 units), and
+elective courses in individual interest. For qualiﬁed students, this program can be blended with an accelerated MBA pathway to receive
+an AACSB-accredited MBA Degree by taking 30 units of MBA core courses.
+Program learning outcomes
+1. Identify appropriate quantitative tools and methods to solve business problems.
+2. Identify appropriate technology tools to solve business problems.
+3. Use data analytics models in making effective business decisions.
+4. Employ technology to analyze data and to aid decision-making.
+5. Explain analytical results in their project reports and other assignments to people with technical and non-technical backgrounds.
+6. Apply analytic skills to evaluate sustainability issues within a business environment and identify areas for improvement.
+7. Apply analytic skills to evaluate diversity, social justice, and equality performance within a business environment and identify the
+areas for improvement. 
+Program Roadmaps
+Program Roadmaps
+These program roadmaps represent recommended pathways through the program. Please see an advisor to create an education plan that
+is customized to meet your needs.
+4-Year Freshmen Roadmaps
+Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration 
+Business Analytics, B.S.: Marketing Analytics Concentration 
+2-Year ADT Roadmaps
+Information System and Supply Chain Analytics Concentration - ADT 
+Business Analytics, B.S.: Marketing Analytics Concentration - ADT 
+Information System and Supply Chain Analytics Concentration
+The coursework in Information Systems and Supply Chain Analytics concentration integrates the knowledge from developing and
+managing information systems technology, designing value-added processes across various organizations involved in supplying goods
+or providing services, with analytics tools that are applied to discover, interpret and communicate meaningful information and patterns
+through analyzing data. Graduates of this concentration can radically design the supply chains to become more resilient, deploy
+information systems to create visibility and capture all available data sources, and utilize analytics to generate insights to improve
+organizations’ decision-making
+Marketing Analytics Concentration
+The “data explosion” in the business world has increased the need for analysts of all kinds and in all types of industries. Marketing
+management, advertising, digital marketing, data modeling, consumer insights, marketing communications - these are all possible ﬁelds
+for someone with skills and experience in marketing analytics. Students completing the coursework in the Marketing Analytics
+concentration acquire the knowledge and skills necessary to utilize a variety of analytical tools and applications for marketing decision-
+making in a digital and data-rich environment.  In particular, students will learn to view marketing through a customer-centric lens and
+advancing their analytics capabilities. They will learn how to leverage data and cutting-edge analytical tools for making strategic
+marketing decision and improving the effectiveness of marketing programs.
+Admission Requirements
+The B.S. in Business Analytics is open to students planning a career or advancing their career in the business analytics ﬁelds and for those
+who meet CSUEB requirements for freshmen or transfer students. The admission requirements can be found in CSUEB admission ofﬁce:
+https://www.csueastbay.edu/admissions/index.html        
+Career Opportunities
+1/5/26, 10:14 PM Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18343&print 1/5
+Recent demand for business analytics positions is on the rise, and there is seemingly no end in the next 10 years and beyond. While the
+U.S. Bureau of Labor Statistics (BLS) does not record statistics for the exact job title “Business Analyst”, it does track multiple job
+categories that fall under the broader umbrella of business analysis, including Management Analysts, Financial Analysts, Market
+Research Analysts, Operations Research Analysts, and so on. There are different growth expectations for various jobs in the ﬁeld between
+2020 and 2030. The projected job growth for management analysts, operations research analysts, and market research analysts is faster or
+much faster than the average projected growth for employment as a whole in the United States. It is expected that, in the next 10 years,
+the US will need 90,679 new jobs every year in the business analytics area. Among them, 18,135 or 20% of annual job openings are
+expected in California alone.
+Student standing and progress toward degree
+The proposed B.S. in Business Analytics program is designed to be completed in eight semesters or four academic years. To meet the
+normal progress requirement, undergraduate students are expected to enroll in and pass an average of 15 units per semester, completing
+the 120 units necessary for graduation in four years. The CBE Undergraduate Advising Ofﬁce and CSUEB Pioneer Coaches will advise
+and support students making steady progress towards their degrees.
+Degree Requirements Unit-Outline
+A baccalaureate of science degree requires a total of 120 units:
+The major requirements consists of 58-59 units;
+General Education (GE) & Graduation Requirements (GR) consist of 52 units;
+Free Electives may consist of 9-10 units (actual number of free elective units may depend on GE/GR units).
+Note: It may be possible to double-count units within the graduation requirements or that a course may satisfy both a graduation
+requirement and a major requirement.  Students should contact their program advisors for information.
+Additional non-curricular degree information
+Academic advising is an integral part of your undergraduate education. The Academic Advisors are here to assist you in achieving your
+academic goals through a concept of shared responsibility. The advisors will share their knowledge, provide support and collaborate with
+you throughout your academic journey. For more information, please visit www.csueastbay.edu/cbeadvising.
+Business Analytics Major Requirements (58-59 units)
+Lower Division Core Courses (10-11)
+The following 10-11 units of lower-division coursework are required:
+Course Name Units: Term Taken GradeGen Ed
+Take the following two (2) courses for 7 units:
+MATH 130 - Calculus I
+Equivalent Quarter Course: Students who have taken MATH 1304
+AND MATH 1305 under a recent quarter catalog will receive credit
+for MATH 130.
+Units: 4 ; Breadth Area:
+GE-2
+MATH 211 - Discrete Structures
+Equivalent Quarter Course: MATH 2150.
+Units: 3
+Plus, select one (1) course for 3-4 units from the following:
+CS 100 - Programming for Everyone
+Equivalent Quarter Course: CS 1160.
+Units: 3
+CS 101 - Computer Science I
+Equivalent Quarter Course: CS 2360.
+Units: 4
+Upper Division Core Courses (30)
+The following thirty (30) units of upper-division coursework are required:
+Course Name Units: Term Taken GradeGen Ed
+BAN 310 - Data Analysis with Python I Units: 3
+BAN 315 - Data Analysis with Python II Units: 3
+BAN 320 - Optimization and Simulation for Business ApplicationsUnits: 3 ; Breadth Area:
+GE-UD-5; Sustainability
+BAN 331 - Database Management and SQL Units: 3
+BAN 340 - Machine Learning for Business Applications Units: 3
+BAN 350 - Data Wrangling and Data Pipeline Units: 3
+MKTG 305W - Business Communication
+Equivalent Quarter Course: MKTG 3495.
+Units: 3 ; Breadth Area:
+GE-UD-4; UWR
+BAN 441 - Business Data Visualization and Reporting Units: 3 ; Breadth Area:
+Social Justice
+BAN 449 - Big Data Technology and Business Applications Units: 3
+BAN 499 - Capstone Seminar Units: 3
+Concentration Requirement
+Students must select one (1) of the following concentrations, for 18 units, to fulﬁll the degree requirements:
+Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration 
+Business Analytics, B.S.: Marketing Analytics Concentration 
+1/5/26, 10:14 PM Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18343&print 2/5
+Information System and Supply Chain Analytics
+Required Courses (6 units)
+Take the following two (2) courses for 6 units:
+Course Name Units: Term Taken GradeGen Ed
+ITM 336 - Information Systems Development and Management
+Equivalent Quarter Course: ITM 4277.
+Units: 3
+MGMT 364 - Global Supply Chain Management
+Equivalent Quarter Course: MGMT 3645.
+Units: 3 ; Breadth Area:
+Diversity
+Elective Courses (12 units)
+Select four (4) courses for 12 units from the following:
+Course Name Units: Term Taken GradeGen Ed
+CS 461 - Artiﬁcial Intelligence
+Equivalent Quarter Course: CS 4810.
+Units: 3
+ITM 338 - Cloud Computing and Ecommerce
+Equivalent Quarter Course: ITM 4278.
+Units: 3
+ITM 446 - Information Security Units: 3
+MGMT 365 - Enterprise Resource Planning and Control
+Equivalent Quarter Course: MGMT 4640.
+Units: 3
+MGMT 450 - Project Management
+Equivalent Quarter Course: MGMT 3110.
+Units: 3
+MGMT 455 - AI Enabled Supply Chain and Logistics Analytics
+Equivalent Quarter Course: MGMT 3115.
+Units: 3
+MGMT 460 - Healthcare Analytics
+Equivalent Quarter Course: MGMT 4660.
+Units: 3
+MGMT 465 - Supply Chain Forecasting with Machine LearningUnits: 3
+Other Undergraduate Degree Requirements
+In addition to major requirements, every student must also complete the University’s baccalaureate requirements for graduation, which
+are described in the Undergrad Baccalaureate & Program Requirements chapter of this catalog. 
+Department Courses Listed by Course Type
+Management Courses
+Department of Management
+Go to information for this department.
+Courses
+Business Analytics
+•  BAN 310 - Data Analysis with Python I Units: 3
+•  BAN 315 - Data Analysis with Python II Units: 3
+•  BAN 320 - Optimization and Simulation for Business Applications Units: 3 ; Breadth Area: GE-UD-5; Sustainability
+•  BAN 331 - Database Management and SQL Units: 3
+•  BAN 340 - Machine Learning for Business Applications Units: 3
+•  BAN 350 - Data Wrangling and Data Pipeline Units: 3
+•  BAN 441 - Business Data Visualization and Reporting Units: 3 ; Breadth Area: Social Justice
+•  BAN 449 - Big Data Technology and Business Applications Units: 3
+•  BAN 499 - Capstone Seminar Units: 3
+Entrepreneurship
+•  MGMT 375 - Launching and Scaling New Ventures Units: 3
+•  MGMT 377 - Social and Environmental Entrepreneurship Units: 3
+•  MGMT 378 - Entrepreneurship Practicum Units: 3
+•  MGMT 485 - Launching and Scaling New Ventures Units: 3
+•  MGMT 487 - Entrepreneurship Practicum Units: 3
+Entrepreneurship: Graduate
+•  MGMT 673 - Entrepreneurship Strategy Units: 3
+•  MGMT 674 - Corporate Entrepreneurship Units: 3
+Information Technology Management
+•  ITM 110 - Fundamentals of Information Systems and Applications Units: 3
+•  ITM 300 - Information Technology Management Units: 3
+•  ITM 330 - Business Applications Programming Units: 3
+•  ITM 331 - Database Management and SQL Units: 3
+•  ITM 332 - Business Data Communications Units: 3
+•  ITM 336 - Information Systems Development and Management Units: 3
+1/5/26, 10:14 PM Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18343&print 3/5
+•  ITM 338 - Cloud Computing and Ecommerce Units: 3
+•  ITM 398 - Internship Units: 1-3
+•  ITM 440 - Business Intelligence Systems Units: 3
+•  ITM 441 - Business Data Visualization and Reporting Units: 3 ; Breadth Area: Social Justice
+•  ITM 442 - Healthcare Information Systems Units: 3
+•  ITM 445 - Blockchain and Smart Contract Units: 3
+•  ITM 446 - Information Security Units: 3
+•  ITM 448 - Information Systems Analytics Units: 3
+•  ITM 449 - Advanced Topics in Information Technology Units: 3
+•  ITM 490 - Independent Study Units: 1-4
+•  ITM 497 - Issues in Information Technology Management Units: 3
+•  ITM 498 - Internship Units: 1-3
+Information Technology Management: Graduate
+•  ITM 690 - Independent Study Units: 1-4
+•  ITM 697 - Issues in Information Technology Management Units: 3
+•  ITM 698 - Internship Units: 1-3
+Management
+•  MGMT 300 - Business and Professional Ethics Units: 3 ; Breadth Area: Social Justice
+•  MGMT 310 - Organizational Behavior Units: 3
+•  MGMT 311 - Managing Diversity in the 21st Century Workplace Units: 3
+•  MGMT 312 - Human Resources Management Units: 3
+•  MGMT 314 - Leadership and Management Units: 3
+•  MGMT 316 - Training and Development Units: 3
+•  MGMT 318 - Employee Relations and Employment Law Units: 3
+•  MGMT 320 - Negotiation and Conﬂict Management Units: 3
+•  MGMT 350 - Decision Science Units: 3 ; Breadth Area: GE-UD-5
+•  MGMT 360 - Operations Management Units: 3
+•  MGMT 362 - AI-enhanced Service Management and Quality Improvement Units: 3
+•  MGMT 364 - Global Supply Chain Management Units: 3 ; Breadth Area: Diversity
+•  MGMT 365 - Enterprise Resource Planning and Control Units: 3
+•  MGMT 369 - Supply Management and E-Commerce Units: 3
+•  MGMT 370 - Business, Government and Society Units: 3 ; Breadth Area: Sustainability Overlay
+•  MGMT 385 - International Business Units: 3
+•  MGMT 398 - Internship Units: 1-3
+•  MGMT 400 - Seminar on Special Topics in Human Resource Management and Organizational Behavior Units: 3
+•  MGMT 402 - Managing the Global Workplace Units: 3
+•  MGMT 404 - Stafﬁng and Talent Management Units: 3
+•  MGMT 406 - Compensation and Reward Systems Units: 3
+•  MGMT 408 - HR Analytics Units: 3
+•  MGMT 450 - Project Management Units: 3
+•  MGMT 455 - AI Enabled Supply Chain and Logistics Analytics Units: 3
+•  MGMT 460 - Healthcare Analytics Units: 3
+•  MGMT 465 - Supply Chain Forecasting with Machine Learning Units: 3
+•  MGMT 490 - Independent Study Units: 1-4
+•  MGMT 497 - Issues in Management Units: 3
+•  MGMT 498 - Internship Units: 1-3
+•  MGMT 499 - Seminar in Strategic Business Management Units: 3
+Management: Graduate
+•  BAN 601 - Technology Fundamentals for Analytics Units: 3
+•  BAN 602 - Quantitative Fundamentals for Analytics Units: 3
+•  BAN 610 - Database Management and Applications Units: 3
+•  BAN 612 - Data Analytics Units: 3
+•  BAN 620 - Data Mining Units: 3
+•  BAN 622 - Data Engineering and Business Intelligence Units: 3
+•  BAN 630 - Optimization Methods for Analytics Units: 3
+•  BAN 632 - Big Data Technology and Applications Units: 3
+•  BAN 660 - Advanced Topics in Big Data Units: 3
+•  BAN 670 - Advanced Topics in Analytics Units: 3
+•  BAN 671 - Generative AI for Business Applications Units: 3
+•  BAN 672 - Business Data Visualization Units: 3
+•  BAN 673 - Time Series Analytics Units: 3
+•  BAN 674 - Machine Learning for Business Analytics Units: 3
+•  BAN 675 - Text Analytics and Generative Artiﬁcial Intelligence Units: 3
+•  BAN 676 - Deep Learning for Business Applications Units: 3
+•  BAN 693 - Business Analytics Capstone Project Units: 3
+•  BAN 698 - Internship Units: 1-3
+•  MGMT 601 - Leading People and Organizations Units: 1.5
+•  MGMT 602 - Business Analytics for Managers Units: 3
+•  MGMT 603 - Managing Complex Issues in Global Context Units: 3
+•  MGMT 608 - Operations and Supply Chain Management Units: 3
+•  MGMT 609 - Negotiation and Conﬂict Resolution Units: 3
+•  MGMT 610 - Strategic Human Resources Management Units: 3
+•  MGMT 612 - Strategic Compensation and Reward Systems Units: 3
+1/5/26, 10:14 PM Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18343&print 4/5
+•  MGMT 614 - Talent Management Units: 3
+•  MGMT 616 - People Analytics Units: 3
+•  MGMT 618 - Human Resources and the Law Units: 3
+•  MGMT 620 - Leading Teams and Managing Creativity Units: 3
+•  MGMT 622 - Managing the Global Workplace Units: 3
+•  MGMT 624 - Special Topics in Human Resource Management and Organizational Behavior Units: 3
+•  MGMT 650 - Global and Sustainable Supply Chains Units: 3
+•  MGMT 652 - Service Operations Management Units: 3
+•  MGMT 654 - Enterprise Planning and Control Units: 3
+•  MGMT 656 - Quality and Lean Management Units: 3
+•  MGMT 658 - Project Management Units: 3
+•  MGMT 660 - Healthcare Operations Management Units: 3
+•  MGMT 662 - Operations Analytics Units: 3
+•  MGMT 670 - Strategic Industry and Competitive Analysis Units: 3
+•  MGMT 672 - Lean Launchpad Seminar Units: 3
+•  MGMT 675 - Innovation Strategy Units: 3
+•  MGMT 676 - Global Strategy Units: 3
+•  MGMT 677 - International Field Immersion Units: 3
+•  MGMT 680 - Sustainability Strategy Units: 3
+•  MGMT 688 - Business Opportunity Consulting Project Units: 3
+•  MGMT 690 - Independent Study Units: 1-4
+•  MGMT 693 - Strategic Management Capstone (Project) Units: 3
+•  MGMT 697 - Issues in Management Units: 3
+•  MGMT 698 - Internship Units: 1-3
+Notes:
+1/5/26, 10:14 PM Business Analytics, B.S.: Information System and Supply Chain Analytics Concentration - CSU East Bay - Modern Campus Catalog™
+https://catalog.csueastbay.edu/preview_degree_planner.php?catoid=39&poid=18343&print 5/5

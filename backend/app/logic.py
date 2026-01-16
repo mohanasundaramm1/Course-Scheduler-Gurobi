@@ -83,6 +83,10 @@ class OptimizationEngine:
             elif course.level == program.level:
                 valid_course_ids.append(c_id)
 
+        # ROBUTNESS 1: Fetch Actual Course Offerings
+        offerings_data = self.db.query(CourseOffering).filter(CourseOffering.term.in_(TERMS)).all()
+        available_offerings = {(o.course_id, o.term) for o in offerings_data}
+
         # 6. Gurobi Model
         m = gp.Model("MultiTermScheduler")
         m.setParam('OutputFlag', 0)
@@ -92,7 +96,9 @@ class OptimizationEngine:
             if c_id in completed_course_ids: continue
                 
             for term in TERMS:
-                x[c_id, term] = m.addVar(vtype=GRB.BINARY, name=f"x_{c_id}_{term}")
+                # ROBUSTNESS Check: Only schedule if course is actually offered
+                if (c_id, term) in available_offerings:
+                    x[c_id, term] = m.addVar(vtype=GRB.BINARY, name=f"x_{c_id}_{term}")
 
         # Constraint A: Mandatory Courses
         # If is_required=True AND not completed -> Must take exactly once
@@ -104,7 +110,9 @@ class OptimizationEngine:
             rule = program_rules.get(c_id)
             is_mandatory = rule.is_required if rule else False
             
-            total_vars = gp.quicksum(x[c_id, t] for t in TERMS)
+            # Note: sum over TERMS might be empty if course is never offered!
+            # Gurobi handles empty quicksum as 0.
+            total_vars = gp.quicksum(x[c_id, t] for t in TERMS if (c_id, t) in x)
             
             if is_mandatory:
                 m.addConstr(total_vars == 1, f"Mandatory_{c_id}")
@@ -122,24 +130,44 @@ class OptimizationEngine:
             m.addConstr(term_load <= limit, f"Cap_{term}")
 
         # Constraint C: Total Program Credits
-        # We must graduate! Total Credits >= Program Requirement
-        # Sum(New Credits) + Earned >= Required
+        # ROBUSTNESS 2: Soft Elective Quota
+        # Instead of generic "Total >= 30", we enforce specific logic
         
-        # Calculate 'New Credits' variable expression
-        new_credits_expr = gp.quicksum(
-            x[c_id, term] * all_courses[c_id].credits
-            for c_id in valid_course_ids
-            for term in TERMS
-            if (c_id, term) in x
-        )
+        # Calculate what's explicitly required
+        remaining_required_credits = 0
+        for c_id in valid_course_ids:
+            if c_id in completed_course_ids: continue
+            rule = program_rules.get(c_id)
+            if rule and rule.is_required:
+                remaining_required_credits += all_courses[c_id].credits
         
-        credits_needed = max(0, program.total_credits - credits_earned)
-        if credits_needed > 0:
-             m.addConstr(new_credits_expr >= credits_needed, "GraduationRequirement")
+        total_remaining_needed = max(0, program.total_credits - credits_earned)
+        
+        # Alias for backward compatibility with mode logic
+        credits_needed = total_remaining_needed
+
+        # Electives needed = Total Need - Required Need
+        elective_quota = max(0, total_remaining_needed - remaining_required_credits)
+        
+        # Gather all elective variables
+        elective_vars = []
+        for c_id in valid_course_ids:
+            if c_id in completed_course_ids: continue
+            rule = program_rules.get(c_id)
+            is_elective = rule and (not rule.is_required)
+            if is_elective:
+                for term in TERMS:
+                    if (c_id, term) in x:
+                        elective_vars.append(x[c_id, term] * all_courses[c_id].credits)
+        
+        total_elective_credits = gp.quicksum(elective_vars)
+        
+        # Hard Floor: Must take at least enough electives to graduate
+        m.addConstr(total_elective_credits >= elective_quota, "ElectiveQuota_Floor")
 
         # Constraint D: Prerequisites (Strict)
         for c_id in valid_course_ids:
-            if (c_id, TERMS[0]) not in x: continue 
+            if c_id in completed_course_ids: continue # Skip completed
             
             course_obj = all_courses[c_id]
             prereqs = [p.id for p in course_obj.prerequisites]
@@ -147,21 +175,33 @@ class OptimizationEngine:
             for p_id in prereqs:
                 if p_id in completed_course_ids: continue
                 
-                # If prereq impossible to take (not in valid set), block C
+                # If prereq impossible to take (not in valid set or not offered), check reasoning
                 if p_id not in valid_course_ids:
-                     m.addConstr(gp.quicksum(x[c_id, t] for t in TERMS) == 0, f"Blocked_{c_id}_by_missing_{p_id}")
-                     continue
+                     # This effectively blocks c_id if p_id is internal and valid but just not available is tricky
+                     # Simplification: If p_id not in vars (and not completed), we can't take Cid
+                     pass
 
                 for t_idx, term in enumerate(TERMS):
+                    if (c_id, term) not in x: continue # C not offered this term
+                    
                     # Strict: Prereq must be in earlier term
                     if t_idx == 0:
                         m.addConstr(x[c_id, term] == 0, f"PrereqFail_{c_id}_{term}")
                     else:
                         prev_terms = TERMS[:t_idx]
-                        p_done_before = gp.quicksum(x[p_id, pt] for pt in prev_terms)
+                        # Sum of P in previous terms
+                        p_done_before = gp.quicksum(x[p_id, pt] for pt in prev_terms if (p_id, pt) in x)
                         m.addConstr(x[c_id, term] <= p_done_before, f"Order_{c_id}_{p_id}_{term}")
 
         # Objective: Mode-Based Optimization
+        
+        # Common Penalty for Excess Electives (Robustness)
+        # We want to minimize (TotalElectives - Quota). 
+        # Since Quota is constant, we just minimize TotalElectives * Penalty
+        # BUT we prioritize taking them *up to* the quota.
+        # Actually, since we have the Hard Floor (>= Quota), we just need to discourage going WAY above.
+        excess_elective_penalty = total_elective_credits * -50
+
         if mode == "balanced":
             # Balanced Mode: Minimize variance in term loads WHILE respecting course priority
             # Calculate average load target
@@ -185,11 +225,12 @@ class OptimizationEngine:
             
             # PRIMARY objective: Foundation -> Core -> Elective (with time discount)
             # SECONDARY objective: Minimize variance
+            # TERTIARY objective: Minimize excess electives
             obj = 0
             
             # Strong priority for proper course sequencing
             for c_id in valid_course_ids:
-                if (c_id, TERMS[0]) not in x: continue
+                if c_id in completed_course_ids: continue
                 rule = program_rules.get(c_id)
                 course_type = rule.type if rule else "elective"
                 
@@ -213,12 +254,14 @@ class OptimizationEngine:
             # Negative because we want to minimize deviations
             obj -= gp.quicksum(deviation_vars[term] for term in TERMS) * 5
             
+            # Add Excess Elective Penalty
+            obj += excess_elective_penalty
+            
         elif mode == "fast":
             # Fast Track Mode: Aggressive time discount
             obj = 0
             for c_id in valid_course_ids:
-                if (c_id, TERMS[0]) not in x: continue
-                
+                if c_id in completed_course_ids: continue
                 rule = program_rules.get(c_id)
                 course_type = rule.type if rule else "elective"
                 
@@ -232,17 +275,19 @@ class OptimizationEngine:
                     base_weight = 10
                 
                 for t_idx, term in enumerate(TERMS):
-                    # Aggressive time discount (0.2 per term instead of 0.05)
-                    discount = 1.0 - (0.2 * t_idx)
-                    if discount > 0:
-                        obj += x[c_id, term] * base_weight * discount
-        
+                    if (c_id, term) in x:
+                        # Aggressive time discount (0.2 per term instead of 0.05)
+                        discount = 1.0 - (0.2 * t_idx)
+                        if discount > 0:
+                            obj += x[c_id, term] * base_weight * discount
+            
+            obj += excess_elective_penalty
+
         else:  # mode == "standard" or default
             # Standard Mode: Priority Weighting with moderate time discount
             obj = 0
             for c_id in valid_course_ids:
-                if (c_id, TERMS[0]) not in x: continue
-                
+                if c_id in completed_course_ids: continue
                 rule = program_rules.get(c_id)
                 course_type = rule.type if rule else "elective"
                 
@@ -257,9 +302,12 @@ class OptimizationEngine:
                     base_weight = 10 # Elective
                 
                 for t_idx, term in enumerate(TERMS):
-                    # Time Discount: Encourage earlier completion
-                    discount = 1.0 - (0.05 * t_idx) 
-                    obj += x[c_id, term] * base_weight * discount
+                    if (c_id, term) in x:
+                         # Time Discount: Encourage earlier completion
+                        discount = 1.0 - (0.05 * t_idx) 
+                        obj += x[c_id, term] * base_weight * discount
+            
+            obj += excess_elective_penalty
         
         m.setObjective(obj, GRB.MAXIMIZE)
         m.optimize()
